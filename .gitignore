@@ -1,0 +1,25 @@
+# Local configuration and runtime data
+.env
+.env.*
+!.env.example
+tunnel.conf
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.log.*
+__pycache__/
+*.py[cod]
+
+# Local builds and release archives
+/build/
+/dist/
+/atmosphere/
+/switch/
+*.elf
+*.nsp
+*.npdm
+*.nso
+*.map
+*.tar
+*.zip

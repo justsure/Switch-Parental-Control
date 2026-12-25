@@ -1,0 +1,8 @@
+{
+    "name": "pctltcp-sysmodule",
+    "version": "2.0.1-dns",
+    "author": "gmaitxqqq",
+    "description": "Switch Parental Control sysmodule with LAN + Remote control",
+    "launch_type": "boot2",
+    "requires_reboot": true
+}

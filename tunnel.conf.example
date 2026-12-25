@@ -1,0 +1,5 @@
+{
+    "host": "your-domain.example",
+    "port": 18888,
+    "psk": "replace-with-a-long-random-switch-token"
+}
